@@ -24,8 +24,8 @@
 - `/components/Stats.jsx`
 - `/components/SongGrid.jsx`
 - `/pages/Legacy.jsx`
-- `/pages/Gallery.jsx`
 - `/pages/Guestbook.jsx`
+- `/pages/Gallery.jsx`
 - `/pages/NotFound.jsx`
 
 ### النشر
